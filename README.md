@@ -1,9 +1,8 @@
 # SOC Analyst Journey
 
-Goal: Become an L1 SOC Analyst
-Start date: 6 December 2026
-Target: First job by mid-2027
-
+- Goal: Become an L1 SOC Analyst
+- Start date: 6 December 2026
+- Target: First job by mid-2027
 ## Progress
 - [x] Week 1: Setup (accounts created)
 - [ ] Week 2: Networking
